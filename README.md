@@ -2,7 +2,7 @@
 
 <img src="./assets/cassette.svg" width="300" align="right" alt="Casete morado con la etiqueta Odoo Mix, lado A">
 
-## Lado A · Sobre mí
+## Sobre mí
 
 Hola, soy Celia, ingeniera en Sistemas Computacionales en Ciudad de México. Desarrollo aplicaciones web, módulos de Odoo e integraciones con APIs.
 
@@ -12,7 +12,7 @@ Hola, soy Celia, ingeniera en Sistemas Computacionales en Ciudad de México. Des
 
 <br clear="right">
 
-## Lado B · En rotación
+## Proyectos
 
 | Pista | Proyecto | De qué va |
 | :-: | :-- | :-- |
